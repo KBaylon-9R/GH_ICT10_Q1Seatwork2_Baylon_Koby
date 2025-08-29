@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", Arial, sans-serif;
+    background: #f5f0e6;
+    color: #3b0a0a;
+}
+
+h1 {
+    text-align: center;
+    background: #3b0a0a;
+    color: beige;   
+    padding: 20px;
+    margin: 0;
+    border-radius: 0 0 15px 15px;
+    font-size: 2.5rem;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.25);
+}
+
+
+py-script {
+    display: block;
+    margin: 20px auto;
+    padding: 15px;
+    background: #fff8f0;
+    border-radius: 12px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.15);
+    width: 80%;
+    max-width: 600px;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #3b0a0a;
+}
+
+
+.menu-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px auto;
+    font-size: 1.1rem;
+}
+
+.menu-table th {
+    background: maroon;
+    color: beige;
+    padding: 10px;
+    text-align: left;
+}
+
+.menu-table td {
+    border-bottom: 1px solid maroon;
+    padding: 10px;
+}
+
+.menu-table tr:hover {
+    background: #f5e9d8; 
+}
